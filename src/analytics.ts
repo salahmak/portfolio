@@ -27,6 +27,11 @@ export function initAnalytics() {
   script.dataset.autoTrack = 'false';
   script.onload = () => {
     window.umami?.track();
+    // Visitors from the business-card QR (salahmak.dev/card redirects here with these UTM params):
+    // a dedicated event so card scans are a one-click count in Umami's Events panel.
+    if (new URLSearchParams(window.location.search).get('utm_source') === 'business-card') {
+      window.umami?.track('card-scan');
+    }
   };
   document.head.appendChild(script);
 }
