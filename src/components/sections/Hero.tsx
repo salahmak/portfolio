@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
 
-const CORE_STACK = ['Python', 'TypeScript', 'React', 'Next.js', 'Flutter', 'TensorFlow', 'PyTorch', 'Docker'];
+const CORE_STACK = ['Python', 'TypeScript', 'FastAPI', 'React', 'Next.js', 'PyTorch', 'vLLM', 'PostgreSQL', 'Docker'];
 
 const Hero = () => {
   const portfolioData = usePortfolioData();

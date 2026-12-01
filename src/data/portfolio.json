@@ -1,28 +1,28 @@
 {
   "hero": {
-    "eyebrow": "AI & Software Engineer",
-    "headlineStart": "I build AI systems & web products that ship",
+    "eyebrow": "AI Engineer · Freelance & Remote",
+    "headlineStart": "I build AI systems & products that ship",
     "headlineHighlight": "measurable results.",
-    "subline": "From LLM-powered platforms and computer-vision on edge devices to full-stack web and mobile apps. I take projects from idea to deployed, working software.",
+    "subline": "LLM features, agents and computer vision, plus the FastAPI/React product around them. I take projects from idea to deployed, working software, as a freelancer or as part of your remote team.",
     "ctaPrimary": "Start a project",
     "ctaSecondary": "Download CV"
   },
   "availability": {
-    "status": "Available for projects",
-    "location": "Algiers · GMT+1",
+    "status": "Open to projects & roles",
+    "location": "Algiers · UTC+1",
     "response": "< 24h response",
-    "focus": "AI · LLMs · Full-Stack"
+    "focus": "LLMs · Agents · Vision"
   },
   "stats": [
-    { "value": "2026", "label": "Engineering degree in AI & Data Science from ENSIA" },
+    { "value": "2026", "label": "Engineering/Master's degree in AI & Data Science from ENSIA" },
     { "value": "4+", "label": "years designing, building and shipping software" },
-    { "value": "3", "label": "countries worked across: Algeria, UAE and Qatar" },
+    { "value": "4", "label": "countries worked across: Algeria, UAE, Qatar and the UK (remote)" },
     { "value": "2", "label": "products founded and launched end-to-end" }
   ],
   "about": {
     "name": "Salah Eddine Makdour",
-    "title": "AI & Software Engineer",
-    "bio": "I'm an AI and software engineer and a graduate of the National School of Artificial Intelligence (ENSIA), holding an Engineering degree in Artificial Intelligence and Data Science. I build full-stack web and mobile products, LLM-powered platforms, and computer-vision systems on edge devices, and ship them all the way to production.",
+    "title": "AI Engineer",
+    "bio": "I'm an AI engineer with an Engineering/Master's degree in AI and Data Science from the National School of Artificial Intelligence (ENSIA). I ship LLM-powered features into production SaaS, run applied research (including a first-author IEEE T-ITS submission), and build computer-vision systems on edge devices, along with the FastAPI/React product around them. I work in English, French and Arabic, and take on freelance projects alongside remote roles.",
     "image": "/profile.png",
     "resume": "/resume.pdf",
     "social": {
@@ -33,38 +33,46 @@
   },
   "skills": [
     {
-      "category": "Programming Languages",
-      "items": ["Python", "C++", "TypeScript", "JavaScript", "Dart", "Java", "HTML/CSS"]
+      "category": "LLMs & Agents",
+      "items": ["LLM Pipelines", "LLM Evaluation", "Prompt Engineering", "RAG", "Agents", "Open-Weight Models", "Quantization", "vLLM"]
     },
     {
-      "category": "Frameworks & Libraries",
-      "items": ["React", "Next.js", "Node.js", "Express.js", "NestJS", "FastAPI", "Django", "Flutter", "TensorFlow", "PyTorch", "LangChain"]
+      "category": "ML & Computer Vision",
+      "items": ["PyTorch", "TensorFlow", "scikit-learn", "Object Detection (YOLO)", "Face Recognition & Tracking (ArcFace, DeepSORT)", "OCR", "Edge Inference (NVIDIA Jetson)", "Deep RL"]
     },
     {
-      "category": "Tools & Platforms",
-      "items": ["Linux", "Git", "Docker", "NVIDIA Jetson", "Odoo", "REST APIs", "PostgreSQL"]
+      "category": "Languages",
+      "items": ["Python", "TypeScript", "JavaScript", "SQL", "C++", "Dart", "Java"]
     },
     {
-      "category": "Fields & Expertise",
-      "items": ["Machine Learning", "Deep Learning", "Computer Vision", "LLMs", "Agentic AI", "Data Mining", "Full-Stack Web & Mobile", "Software Engineering"]
+      "category": "Engineering",
+      "items": ["FastAPI", "NestJS", "React", "Next.js", "PostgreSQL", "MongoDB", "Redis", "Kafka", "Docker", "CI/CD", "AWS", "Linux"]
     }
   ],
   "experience": [
     {
+      "title": "Full-Stack Engineer",
+      "company": "Base360.ai - The Flex",
+      "location": "Remote (London, UK)",
+      "startDate": "September 2026",
+      "endDate": "December 2026",
+      "description": "Building a property-management SaaS with FastAPI, React, PostgreSQL (AWS RDS), Redis and Docker. Built an AI-powered review management module that aggregates guest reviews across booking channels (Channex API), runs guest sentiment analysis, and surfaces complaints from reviews and guest chats for cleaning and maintenance teams. Refactored the AI summary pipeline so each stay is summarised once and shared across review management, the unified inbox and stay summaries, removing duplicate LLM calls. Also built a direct booking engine with Stripe fees and a loyalty points system with a production migration, shipping through an agentic workflow of parallel Claude Code sessions with planning, multi-agent review and tests."
+    },
+    {
       "title": "Software Engineer (Part-time)",
       "company": "Dusens Research (Dusens Group)",
-      "location": "Algeria",
+      "location": "Algiers, Algeria",
       "startDate": "October 2025",
       "endDate": "Present",
-      "description": "Part of a newly established AI department transitioning the company's workflow toward AI capabilities. Architecting and building advanced internal tools, and designing project architectures for AI pipeline integration, including model deployment and data-processing workflows."
+      "description": "Part of a newly formed AI department, architecting AI-ready internal software and its data pipelines, including AI-pipeline integration and model deployment. Led development of SensQuest, an in-house survey platform (NestJS, React, PostgreSQL) replacing SurveyToGo, with automated interview quality checks (pace, straight-lining, GPS, duplicates) that tier responses for review."
     },
     {
       "title": "AI Research Intern",
       "company": "University of Doha for Science and Technology (UDST)",
-      "location": "Qatar",
+      "location": "Doha, Qatar",
       "startDate": "February 2026",
       "endDate": "July 2026",
-      "description": "Finalized my final-year research project and contributed to several faculty projects across AI and software engineering."
+      "description": "Applied LLMs to clinical triage: built an end-to-end pipeline classifying emergency-department encounters into three acuity levels from MIMIC-IV-ED notes and vitals. Benchmarked four open-weight LLMs (24-35B, quantized for L4 GPUs) served via vLLM across six prompting strategies, reaching 73% accuracy, with a safety-focused evaluation of under-triage."
     },
     {
       "title": "Backend Software Engineer (Part-time)",
@@ -72,7 +80,7 @@
       "location": "Algeria",
       "startDate": "October 2025",
       "endDate": "January 2026",
-      "description": "Built backend services for a CRM application with NestJS in a microservice architecture, contributing to scalable, maintainable API design and implementation."
+      "description": "Built backend services for a CRM platform: 13 NestJS microservices with real-time chat and Kafka messaging."
     },
     {
       "title": "Edge AI Intern",
@@ -80,7 +88,7 @@
       "location": "Algeria",
       "startDate": "July 2024",
       "endDate": "September 2024",
-      "description": "Built an edge AI system for real-time face identification on NVIDIA Jetson, evaluating SSD, MTCNN, SCRFD and YOLO detectors, ArcFace for feature embedding, and DeepSORT for tracking, with MQTT for backend communication."
+      "description": "Built a real-time face identification and tracking system on NVIDIA Jetson, with no cloud dependency: evaluated SSD, MTCNN, SCRFD and YOLO detectors, matched identities with ArcFace embeddings, and tracked multiple people with DeepSORT, using MQTT for backend communication."
     },
     {
       "title": "Software Engineering Freelancer",
@@ -88,15 +96,15 @@
       "location": "Remote",
       "startDate": "June 2024",
       "endDate": "September 2024",
-      "description": "Contributed to an ATEX equipment-inspection management platform as a freelancer, developing and optimizing features to streamline safety workflows, strengthen loss prevention, and ensure regulatory compliance for equipment in hazardous environments."
+      "description": "Built an offline-first ATEX equipment-inspection PWA with Next.js and Supabase, streamlining safety workflows, strengthening loss prevention, and supporting regulatory compliance for equipment in hazardous environments."
     },
     {
       "title": "AI Research Intern",
       "company": "NYU Abu Dhabi (NYUAD)",
-      "location": "UAE",
+      "location": "Abu Dhabi, UAE",
       "startDate": "July 2024",
       "endDate": "September 2024",
-      "description": "Contributed to \"Using Deep Reinforcement Learning for Automatic Code Optimization in the Tiramisu Compiler\", getting into RL and compiler fundamentals and simplifying the Tiramisu compiler's build process."
+      "description": "Contributed to deep reinforcement learning for automatic code optimization in the Tiramisu compiler, and simplified the compiler's build process."
     },
     {
       "title": "Edge AI Intern",
@@ -104,7 +112,7 @@
       "location": "Algeria",
       "startDate": "July 2023",
       "endDate": "September 2023",
-      "description": "Built an edge AI system for fire detection using a trained YOLOv8 model for real-time video analysis, deployed on NVIDIA Jetson for on-site processing, with the lightweight MQTT protocol transmitting instant low-bandwidth alerts on fire or smoke."
+      "description": "Built and deployed a real-time fire and smoke detector (YOLOv8) on NVIDIA Jetson for on-device inference, with low-latency, low-bandwidth MQTT alerts."
     },
     {
       "title": "Founder & Ex-President",
@@ -117,12 +125,12 @@
   ],
   "education": [
     {
-      "degree": "Engineering Degree in Artificial Intelligence & Data Science",
+      "degree": "Engineering/Master's Degree in Artificial Intelligence & Data Science",
       "institution": "National School of Artificial Intelligence (ENSIA)",
-      "location": "Algeria",
+      "location": "Algiers, Algeria",
       "startDate": "2021",
       "endDate": "2026",
-      "description": "Graduated with an Engineering degree specializing in Artificial Intelligence and Data Science, with a strong software-engineering foundation. Final-year project: a spoof-verification framework for ADAS traffic-sign perception, with a manuscript authored for IEEE Transactions on Intelligent Transportation Systems."
+      "description": "Engineering/Master's degree specializing in Artificial Intelligence and Data Science, with a strong software-engineering foundation. Final-year research: a multi-sensor spoof-verification framework for ADAS traffic-sign perception, submitted as a first-author manuscript to IEEE Transactions on Intelligent Transportation Systems."
     },
     {
       "degree": "BAC in Mathematics",
@@ -135,29 +143,29 @@
   ],
   "projects": [
     {
+      "title": "SensQuest - Survey Platform",
+      "category": "CLIENT",
+      "featured": true,
+      "role": "Lead Engineer · Dusens Research",
+      "year": "2026",
+      "outcome": "Replaced SurveyToGo with an in-house platform built for AI-assisted quality control",
+      "metrics": ["Automated interview quality checks: pace, straight-lining, GPS, duplicates", "Responses tiered automatically so reviewers focus on the risky ones", "NestJS backend with a React frontend on PostgreSQL"],
+      "description": "An in-house survey platform built to replace SurveyToGo for Dusens Research. Every interview runs through automated quality checks that flag rushed pacing, straight-lined answers, GPS anomalies and duplicates, then tiers each response so the review team knows where to look first.",
+      "technologies": ["NestJS", "React", "PostgreSQL", "TypeScript", "Data Pipelines"],
+      "image": "/projects/sensquest.png"
+    },
+    {
       "title": "Syllabri - AI Learning Platform",
       "category": "PRODUCT",
       "featured": true,
       "role": "Founder & Software Engineer",
       "year": "2025",
-      "outcome": "Built an AI study platform from concept to MVP, solo",
-      "metrics": ["Async PDF ingestion pipeline with OCR & automated topic extraction", "Topic-scoped LLM chat, explanations & dynamic quiz generation", "FastAPI backend with a responsive React frontend"],
-      "description": "A full-stack AI educational platform that structures student learning from uploaded course materials and makes it interactive using LLMs, turning raw PDFs into topic-scoped AI chat, dynamic quizzes and on-demand explanations.",
-      "technologies": ["Python", "FastAPI", "React", "LLMs", "OCR", "Async Pipelines"],
+      "outcome": "Built an AI study platform from concept to live MVP, solo",
+      "metrics": ["Async PDF ingestion pipeline with OCR & automated topic extraction", "RAG-based, topic-scoped AI chat, explanations & quiz generation", "FastAPI backend with a responsive React frontend"],
+      "description": "A full-stack AI learning platform where learners study their own course PDFs. Uploaded materials go through OCR and topic extraction, then become topic-scoped AI chat, quizzes and on-demand explanations grounded in the source material through RAG.",
+      "technologies": ["Python", "FastAPI", "React", "LLMs", "RAG", "OCR"],
       "image": "/projects/syllabri.png",
       "demo": "https://syllabri.vercel.app/"
-    },
-    {
-      "title": "AI-Based Driver Assignment Optimization",
-      "category": "ACADEMIC",
-      "featured": true,
-      "role": "ML Engineer",
-      "year": "2023",
-      "outcome": "Cut rider wait times by up to 5x",
-      "metrics": ["5x faster driver-rider matching", "86K+ trip records analyzed", "Lower cancellation rates"],
-      "description": "An AI model that optimizes driver-rider matching for a ride-hailing platform by analyzing driver behavior and trip data. Built with Python and TensorFlow on a dataset of 86K+ records to improve assignment efficiency and user satisfaction.",
-      "technologies": ["Python", "TensorFlow", "Predictive Modeling", "Optimization"],
-      "image": "/projects/yassir.png"
     },
     {
       "title": "Forest Fire Detection System",
@@ -178,10 +186,22 @@
       "role": "Software Engineer (Freelance · Optimus LPE)",
       "year": "2024",
       "outcome": "Streamlined safety-critical inspection workflows for hazardous environments",
-      "metrics": ["Digital inspection forms & automated reporting", "Loss-prevention & ATEX compliance features", "Built for equipment in hazardous environments"],
-      "description": "An ATEX equipment-inspection management platform for industrial safety. Developed and optimized features that streamline critical safety workflows, strengthen loss prevention, and ensure regulatory compliance for equipment used in hazardous environments.",
-      "technologies": ["React", "Node.js", "PostgreSQL", "REST API", "PDF Generation"],
+      "metrics": ["Offline-first PWA for on-site inspections", "Digital inspection forms & automated reporting", "Loss-prevention & ATEX compliance features"],
+      "description": "An offline-first inspection management PWA for ATEX equipment used in hazardous environments. Developed features that let inspectors work on site without connectivity, streamline safety workflows, strengthen loss prevention, and support regulatory compliance.",
+      "technologies": ["Next.js", "Supabase", "PWA", "Offline-First", "PDF Generation"],
       "image": "/projects/atex.png"
+    },
+    {
+      "title": "AI-Based Driver Assignment Optimization",
+      "category": "ACADEMIC",
+      "featured": true,
+      "role": "ML Engineer",
+      "year": "2023",
+      "outcome": "Cut rider wait times by up to 5x",
+      "metrics": ["5x faster driver-rider matching", "86K+ trip records analyzed", "Lower cancellation rates"],
+      "description": "An AI model that optimizes driver-rider matching for a ride-hailing platform by analyzing driver behavior and trip data. Built with Python and TensorFlow on a dataset of 86K+ records to improve assignment efficiency and user satisfaction.",
+      "technologies": ["Python", "TensorFlow", "Predictive Modeling", "Optimization"],
+      "image": "/projects/yassir.png"
     },
     {
       "title": "Notiverse App",
@@ -211,7 +231,7 @@
       "category": "ACADEMIC",
       "role": "AI Researcher - Final-Year Project",
       "year": "2026",
-      "outcome": "IEEE ITS manuscript · 0.71 mean AUROC",
+      "outcome": "First-author IEEE T-ITS submission · 0.71 mean AUROC",
       "description": "A modular, multi-sensor framework that flags spoofed and contextually implausible traffic signs in ADAS perception, fusing contextual, physical (camera-LiDAR) and pixel-level branches through a reliability-aware late-fusion layer. Built the contextual branch (104 association-rule-mining rules + calibrated logistic regression on BDD100K) and released a public, human-verified BDD100K annotation extension of 16,515 VLM-labeled sign crops on IEEE DataPort.",
       "technologies": ["PyTorch", "Computer Vision", "Sensor Fusion", "LiDAR", "Association Rule Mining"],
       "image": "/projects/adas.png",
@@ -236,53 +256,12 @@
       "image": "/projects/course-seeker.png",
       "github": "https://github.com/Online-directory-for-Private-Schools/backend",
       "demo": "https://course-seeker-api-docs.vercel.app/"
-    },
-    {
-      "title": "SatisUniv",
-      "category": "ACADEMIC",
-      "role": "Full-Stack Developer",
-      "year": "2023",
-      "description": "A platform designed to improve school-stakeholder satisfaction through better communication and feedback systems.",
-      "technologies": ["TypeScript", "React", "Node.js"],
-      "image": "/projects/satisuniv.png"
-    },
-    {
-      "title": "ENSIA Hub Library Website",
-      "category": "ACADEMIC",
-      "role": "Lead Developer",
-      "year": "2022",
-      "description": "Led development of a library website for the ENSIA Tech Community, providing learning resources for students.",
-      "technologies": ["Next.js", "React", "Node.js"],
-      "image": "/projects/ensiahub.png",
-      "github": "https://github.com/ETC-development/ETC-Library-Website",
-      "demo": "https://ensia-hub.netlify.app/"
-    },
-    {
-      "title": "ETC Club Website",
-      "category": "ACADEMIC",
-      "role": "Full-Stack Developer",
-      "year": "2022",
-      "description": "Official website for the ENSIA Tech Community club, built with Next.js and TypeScript.",
-      "technologies": ["Next.js", "React", "TypeScript"],
-      "image": "/projects/etc.png",
-      "demo": "https://etc-club.vercel.app/"
-    },
-    {
-      "title": "COVID-19 Shopping App",
-      "category": "ACADEMIC",
-      "role": "Mobile Developer",
-      "year": "2020",
-      "outcome": "Top 15 in IEEE Quarantine Hackathon",
-      "description": "Mobile application to facilitate safe shopping during the COVID-19 pandemic. Ranked top 15 in the IEEE Quarantine Hackathon.",
-      "technologies": ["Flutter", "Dart"],
-      "image": "/projects/ecommerce.png",
-      "github": "https://github.com/salahmak/quick-Shopping-app-for-covid-19-pandemic"
     }
   ],
   "testimonials": [],
   "contact": {
-    "email": "salah-eddine.makdour@ensia.edu.dz",
+    "email": "salah.mak@protonmail.com",
     "phone": "(+213) 562193983",
-    "address": "Sidi Abdellah, Algiers, Algeria"
+    "address": "Algiers, Algeria"
   }
 }
