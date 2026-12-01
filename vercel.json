@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/card",
+      "destination": "/?utm_source=business-card&utm_medium=qr",
+      "permanent": false
+    },
+    {
+      "source": "/CARD",
+      "destination": "/?utm_source=business-card&utm_medium=qr",
+      "permanent": false
+    }
+  ]
+}
