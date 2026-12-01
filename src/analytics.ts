@@ -6,6 +6,12 @@ const UMAMI_WEBSITE_ID = '922481e4-7f8d-4497-add8-3ac19600b32f';
 // (skips `npm run dev`, `vite preview` and Vercel preview deployments).
 const LIVE_DOMAINS = ['salahmak.dev', 'www.salahmak.dev'];
 
+declare global {
+  interface Window {
+    umami?: { track: (...args: unknown[]) => Promise<unknown> };
+  }
+}
+
 export function initAnalytics() {
   if (!UMAMI_WEBSITE_ID || !import.meta.env.PROD) return;
 
@@ -14,5 +20,13 @@ export function initAnalytics() {
   script.src = 'https://cloud.umami.is/script.js';
   script.dataset.websiteId = UMAMI_WEBSITE_ID;
   script.dataset.domains = LIVE_DOMAINS.join(',');
+  // Umami's auto-track waits for the window `load` event, i.e. until every image has downloaded.
+  // On a phone that can take long enough that a quick QR-scan visitor leaves first and is never
+  // counted. Send the pageview as soon as the tracker itself is ready instead. (It's a one-page
+  // site, so we don't need auto-track's route-change tracking.)
+  script.dataset.autoTrack = 'false';
+  script.onload = () => {
+    window.umami?.track();
+  };
   document.head.appendChild(script);
 }
