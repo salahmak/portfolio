@@ -1,19 +1,22 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import ThemeToggle from '../ui/ThemeToggle';
-
-const NAV_ITEMS = [
-  { id: 'work', label: 'Work' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'experience', label: 'Log' },
-  { id: 'about', label: 'About' },
-];
+import LanguageToggle from '../ui/LanguageToggle';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
   const { contact, availability } = usePortfolioData();
+  const { t } = useLanguage();
+
+  const NAV_ITEMS = [
+    { id: 'work', label: t.nav.work },
+    { id: 'skills', label: t.nav.skills },
+    { id: 'experience', label: t.nav.log },
+    { id: 'about', label: t.nav.about },
+  ];
 
   // Close mobile menu when location changes
   useEffect(() => {
@@ -59,18 +62,22 @@ const Header = () => {
             {availability.status}
           </span>
           <a href={`mailto:${contact.email}`} className="btn-push-primary !px-4 !py-2 text-xs">
-            Book a call
+            {t.nav.bookCall}
           </a>
-          <ThemeToggle />
+          <div className="flex items-center gap-2">
+            <LanguageToggle />
+            <ThemeToggle />
+          </div>
         </nav>
 
         {/* Mobile controls */}
         <div className="flex items-center gap-3 md:hidden">
+          <LanguageToggle />
           <ThemeToggle />
           <button
             className="panel flex h-10 w-10 items-center justify-center"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-label={isMenuOpen ? t.nav.closeMenu : t.nav.openMenu}
           >
             {isMenuOpen ? (
               <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -100,7 +107,7 @@ const Header = () => {
               </Link>
             ))}
             <a href={`mailto:${contact.email}`} className="btn-push-primary mt-4 text-xs">
-              Book a call
+              {t.nav.bookCall}
             </a>
           </div>
         </nav>

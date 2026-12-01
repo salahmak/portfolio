@@ -1,7 +1,9 @@
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 
 const Footer = () => {
   const { about, contact } = usePortfolioData();
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   const scrollToTop = () => {
@@ -15,14 +17,14 @@ const Footer = () => {
           © {currentYear} {about.name}
         </p>
         <p className="font-mono text-xs uppercase tracking-widest text-bone/60 dark:text-ink/60">
-          Designed & built by hand <span className="text-accent">■</span> Algiers, DZ
+          {t.footer.builtBy} <span className="text-accent">■</span> {t.footer.place}
         </p>
         <div className="flex items-center gap-6">
           <a
             href={`mailto:${contact.email}`}
             className="font-mono text-xs uppercase tracking-widest transition-colors hover:text-accent"
           >
-            Email
+            {t.footer.email}
           </a>
           <a
             href={about.social.github}
@@ -43,9 +45,9 @@ const Footer = () => {
           <button
             onClick={scrollToTop}
             className="font-mono text-xs uppercase tracking-widest transition-colors hover:text-accent"
-            aria-label="Back to top"
+            aria-label={t.footer.backToTop}
           >
-            Top ↑
+            {t.footer.top}
           </button>
         </div>
       </div>

@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import SectionTitle from '../ui/SectionTitle';
 
 const Skills = () => {
   const { skills } = usePortfolioData();
+  const { t } = useLanguage();
 
   if (!skills.length) {
     return null;
@@ -12,7 +14,7 @@ const Skills = () => {
   return (
     <section id="skills" className="border-t-2 border-ink py-20 dark:border-bone md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <SectionTitle index="02" label="Capabilities" title="What I work with" />
+        <SectionTitle index="02" label={t.skills.label} title={t.skills.title} />
 
         <motion.div
           initial={{ opacity: 0, y: 12 }}

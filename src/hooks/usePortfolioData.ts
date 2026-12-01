@@ -1,5 +1,7 @@
-import { useState, useEffect } from 'react';
-import portfolioData from '../data/portfolio.json';
+import en from '../data/portfolio.en.json';
+import fr from '../data/portfolio.fr.json';
+import type { Language } from '../i18n/languages';
+import useLanguage from './useLanguage';
 
 export interface PortfolioData {
   hero: {
@@ -81,13 +83,13 @@ export interface PortfolioData {
   };
 }
 
+// One full content file per language. Keep links, images and ordering in sync across them.
+const CONTENT: Record<Language, PortfolioData> = {
+  en: en as PortfolioData,
+  fr: fr as PortfolioData,
+};
+
 export default function usePortfolioData(): PortfolioData {
-  const [data, setData] = useState<PortfolioData>(portfolioData as PortfolioData);
-
-  // This can be extended to fetch data from an API in the future
-  useEffect(() => {
-    setData(portfolioData as PortfolioData);
-  }, []);
-
-  return data;
+  const { language } = useLanguage();
+  return CONTENT[language];
 }

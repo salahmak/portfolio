@@ -1,11 +1,13 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 
 const CORE_STACK = ['Python', 'TypeScript', 'FastAPI', 'React', 'Next.js', 'PyTorch', 'vLLM', 'PostgreSQL', 'Docker'];
 
 const Hero = () => {
   const portfolioData = usePortfolioData();
   const { hero, availability, contact, about } = portfolioData;
+  const { t } = useLanguage();
 
   return (
     <section className="bg-grid relative flex min-h-screen flex-col justify-between pt-16">
@@ -17,7 +19,7 @@ const Hero = () => {
         >
           <p className="label-mono mb-10 flex items-center gap-3 text-meta">
             <span className="inline-block h-2 w-2 bg-accent" aria-hidden="true"></span>
-            {hero.eyebrow} · Est. 2020
+            {hero.eyebrow} · {t.hero.est}
           </p>
 
           <h1 className="font-display max-w-4xl text-5xl font-bold uppercase leading-[0.95] tracking-tight md:text-7xl">
@@ -48,7 +50,7 @@ const Hero = () => {
         >
           {[
             {
-              label: 'Status',
+              label: t.hero.status,
               value: (
                 <span className="flex items-center gap-2">
                   <span className="h-2 w-2 animate-pulse-soft bg-accent" aria-hidden="true"></span>
@@ -56,9 +58,9 @@ const Hero = () => {
                 </span>
               ),
             },
-            { label: 'Location', value: availability.location },
-            { label: 'Response', value: availability.response },
-            { label: 'Focus', value: availability.focus },
+            { label: t.hero.location, value: availability.location },
+            { label: t.hero.response, value: availability.response },
+            { label: t.hero.focus, value: availability.focus },
           ].map((cell, i) => {
             const cellBorders = [
               '',
@@ -67,7 +69,7 @@ const Hero = () => {
               'border-l-2 border-t-2 md:border-t-0',
             ];
             return (
-              <div key={cell.label} className={`p-4 border-ink dark:border-bone ${cellBorders[i]}`}>
+              <div key={i} className={`p-4 border-ink dark:border-bone ${cellBorders[i]}`}>
                 <dt className="label-mono text-meta">{cell.label}</dt>
                 <dd className="mt-2 font-mono text-sm font-semibold">{cell.value}</dd>
               </div>
@@ -79,7 +81,7 @@ const Hero = () => {
       {/* Static stack strip */}
       <div className="border-t-2 border-ink bg-ink py-3 text-bone dark:border-bone dark:bg-bone dark:text-ink">
         <p className="label-mono mx-auto max-w-6xl overflow-hidden text-ellipsis whitespace-nowrap px-4 text-center md:px-6">
-          <span className="text-bone/50 dark:text-ink/50">Core stack: </span>
+          <span className="text-bone/50 dark:text-ink/50">{t.hero.coreStack}</span>
           {CORE_STACK.join('  ·  ')}
         </p>
       </div>

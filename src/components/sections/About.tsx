@@ -1,14 +1,16 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import SectionTitle from '../ui/SectionTitle';
 
 const About = () => {
   const { about, stats, availability } = usePortfolioData();
+  const { t } = useLanguage();
 
   return (
     <section id="about" className="border-t-2 border-ink py-20 dark:border-bone md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <SectionTitle index="04" label="About" title="The person behind the work" />
+        <SectionTitle index="04" label={t.about.label} title={t.about.title} />
 
         <div className="grid items-start gap-10 md:grid-cols-[320px_1fr]">
           {/* Photo panel */}

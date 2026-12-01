@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import SectionTitle from '../ui/SectionTitle';
 
 const Projects = () => {
   const { projects, contact } = usePortfolioData();
+  const { t } = useLanguage();
 
   if (!projects.length) {
     return null;
@@ -15,7 +17,7 @@ const Projects = () => {
   return (
     <section id="work" className="border-t-2 border-ink py-20 dark:border-bone md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <SectionTitle index="01" label="Work" title="Selected case studies" />
+        <SectionTitle index="01" label={t.projects.label} title={t.projects.title} />
 
         <div className="space-y-16">
           {featured.map((project, index) => (
@@ -30,7 +32,7 @@ const Projects = () => {
               {/* Image panel - alternate sides on desktop */}
               <div className={`panel overflow-hidden shadow-hard dark:shadow-hard-bone ${index % 2 === 1 ? 'md:order-2' : ''}`}>
                 <div className="flex items-center justify-between border-b-2 border-ink px-4 py-2 dark:border-bone">
-                  <span className="label-mono">[CASE-{String(index + 1).padStart(2, '0')}]</span>
+                  <span className="label-mono">[{t.projects.caseTag}-{String(index + 1).padStart(2, '0')}]</span>
                   <span className="label-mono text-meta">{project.year}</span>
                 </div>
                 <img
@@ -44,7 +46,7 @@ const Projects = () => {
               {/* Content */}
               <div className={`flex flex-col justify-center ${index % 2 === 1 ? 'md:order-1' : ''}`}>
                 <div className="flex items-center gap-3">
-                  {project.category && <span className="category-tag">{project.category}</span>}
+                  {project.category && <span className="category-tag">{t.categories[project.category]}</span>}
                   <p className="label-mono text-meta">{project.role}</p>
                 </div>
                 <h3 className="font-display mt-3 text-2xl font-bold uppercase tracking-tight md:text-3xl">
@@ -82,17 +84,17 @@ const Projects = () => {
                   <div className="mt-6 flex flex-wrap gap-4">
                     {project.demo && (
                       <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn-push-ghost !px-4 !py-2 text-xs">
-                        Live demo ↗
+                        {t.projects.liveDemo}
                       </a>
                     )}
                     {project.github && (
                       <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn-push-ghost !px-4 !py-2 text-xs">
-                        Source ↗
+                        {t.projects.source}
                       </a>
                     )}
                     {project.dataset && (
                       <a href={project.dataset} target="_blank" rel="noopener noreferrer" className="btn-push-ghost !px-4 !py-2 text-xs">
-                        Dataset ↗
+                        {t.projects.dataset}
                       </a>
                     )}
                   </div>
@@ -105,10 +107,10 @@ const Projects = () => {
         {/* Mid-page conversion nudge */}
         <div className="panel mt-16 flex flex-col items-start justify-between gap-6 p-6 shadow-hard dark:shadow-hard-bone md:flex-row md:items-center md:p-8">
           <p className="font-display text-xl font-bold uppercase md:text-2xl">
-            Have a similar problem to solve?
+            {t.projects.nudge}
           </p>
           <a href={`mailto:${contact.email}`} className="btn-push-primary shrink-0">
-            Let's talk →
+            {t.projects.letsTalk}
           </a>
         </div>
 
@@ -117,7 +119,7 @@ const Projects = () => {
           <div className="mt-20">
             <div className="label-mono mb-8 flex items-center gap-3 text-meta">
               <span className="inline-block h-2 w-2 bg-accent" aria-hidden="true"></span>
-              <span>[ More work / Archive ]</span>
+              <span>[ {t.projects.archive} ]</span>
               <span className="hidden sm:block flex-1 border-t-2 border-ink/20 dark:border-bone/20"></span>
             </div>
             <motion.div
@@ -133,7 +135,7 @@ const Projects = () => {
                   className="panel flex flex-col p-5 transition-colors duration-150 hover:border-accent dark:hover:border-accent"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    {project.category && <span className="category-tag">{project.category}</span>}
+                    {project.category && <span className="category-tag">{t.categories[project.category]}</span>}
                     <span className="label-mono text-meta">{project.year}</span>
                   </div>
                   <h4 className="font-display mt-3 text-lg font-bold uppercase leading-tight">
@@ -153,17 +155,17 @@ const Projects = () => {
                     <div className="label-mono mt-4 flex flex-wrap gap-4 border-t-2 border-ink/10 pt-3 dark:border-bone/10">
                       {project.demo && (
                         <a href={project.demo} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-accent">
-                          Demo ↗
+                          {t.projects.demoShort}
                         </a>
                       )}
                       {project.github && (
                         <a href={project.github} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-accent">
-                          Source ↗
+                          {t.projects.source}
                         </a>
                       )}
                       {project.dataset && (
                         <a href={project.dataset} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-accent">
-                          Dataset ↗
+                          {t.projects.dataset}
                         </a>
                       )}
                     </div>

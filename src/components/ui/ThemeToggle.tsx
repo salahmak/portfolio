@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
+import useLanguage from '../../hooks/useLanguage';
 
 const ThemeToggle = () => {
+  const { t } = useLanguage();
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     if (typeof window !== 'undefined') {
       const savedTheme = localStorage.getItem('theme');
@@ -25,8 +27,8 @@ const ThemeToggle = () => {
     <button
       onClick={toggleTheme}
       className="panel label-mono flex h-10 w-10 items-center justify-center transition-all duration-150 hover:bg-accent hover:text-bone"
-      aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
-      title={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
+      aria-label={theme === 'light' ? t.theme.toDark : t.theme.toLight}
+      title={theme === 'light' ? t.theme.toDark : t.theme.toLight}
     >
       {theme === 'light' ? (
         <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

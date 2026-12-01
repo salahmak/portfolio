@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import SectionTitle from '../ui/SectionTitle';
 
 const Experience = () => {
   const { experience, education } = usePortfolioData();
+  const { t } = useLanguage();
 
   if (!experience.length && !education.length) {
     return null;
@@ -12,7 +14,7 @@ const Experience = () => {
   return (
     <section id="experience" className="border-t-2 border-ink py-20 dark:border-bone md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <SectionTitle index="03" label="Log" title="Experience" />
+        <SectionTitle index="03" label={t.experience.label} title={t.experience.title} />
 
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -46,7 +48,7 @@ const Experience = () => {
           <>
             <div className="label-mono mb-6 mt-16 flex items-center gap-3 text-meta">
               <span className="inline-block h-2 w-2 bg-accent" aria-hidden="true"></span>
-              <span>[ Training / Education ]</span>
+              <span>[ {t.experience.education} ]</span>
               <span className="hidden sm:block flex-1 border-t-2 border-ink/20 dark:border-bone/20"></span>
             </div>
             <motion.div

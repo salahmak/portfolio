@@ -1,14 +1,16 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import SectionTitle from '../ui/SectionTitle';
 
 const Contact = () => {
   const { contact, availability, about } = usePortfolioData();
+  const { t } = useLanguage();
 
   return (
     <section id="contact" className="border-t-2 border-ink py-20 dark:border-bone md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <SectionTitle index="06" label="Contact" title="Have a project in mind?" />
+        <SectionTitle index="06" label={t.contact.label} title={t.contact.title} />
 
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -20,9 +22,7 @@ const Contact = () => {
           <div className="grid md:grid-cols-[1fr_320px]">
             <div className="p-6 md:p-10">
               <p className="max-w-xl text-lg leading-relaxed text-ink/80 dark:text-bone/80">
-                Tell me what you're building and where it hurts. I'll reply with an honest
-                assessment of how I can help, usually within a day. No forms, no gatekeeping:
-                one email starts the conversation.
+                {t.contact.body}
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-5">
@@ -48,15 +48,15 @@ const Contact = () => {
             {/* Contact spec panel */}
             <div className="border-t-2 border-ink dark:border-bone md:border-l-2 md:border-t-0">
               <div className="border-b-2 border-ink p-5 dark:border-bone">
-                <p className="label-mono text-meta">Status</p>
+                <p className="label-mono text-meta">{t.contact.status}</p>
                 <p className="mt-2 font-mono text-sm font-semibold uppercase">{availability.status}</p>
               </div>
               <div className="border-b-2 border-ink p-5 dark:border-bone">
-                <p className="label-mono text-meta">Phone</p>
+                <p className="label-mono text-meta">{t.contact.phone}</p>
                 <p className="mt-2 font-mono text-sm font-semibold">{contact.phone}</p>
               </div>
               <div className="p-5">
-                <p className="label-mono text-meta">Based in</p>
+                <p className="label-mono text-meta">{t.contact.basedIn}</p>
                 <p className="mt-2 font-mono text-sm font-semibold uppercase">{contact.address}</p>
               </div>
             </div>

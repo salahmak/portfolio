@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion';
 import usePortfolioData from '../../hooks/usePortfolioData';
+import useLanguage from '../../hooks/useLanguage';
 import SectionTitle from '../ui/SectionTitle';
 
 const Testimonials = () => {
   const { testimonials } = usePortfolioData();
+  const { t } = useLanguage();
 
   if (!testimonials.length) {
     return null;
@@ -12,7 +14,7 @@ const Testimonials = () => {
   return (
     <section id="testimonials" className="border-t-2 border-ink py-20 dark:border-bone md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <SectionTitle index="05" label="Proof" title="What clients say" />
+        <SectionTitle index="05" label={t.testimonials.label} title={t.testimonials.title} />
 
         <div className="grid gap-6 md:grid-cols-2">
           {testimonials.map((testimonial, index) => (

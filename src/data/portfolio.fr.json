@@ -1,0 +1,267 @@
+{
+  "hero": {
+    "eyebrow": "Ingénieur IA · Freelance & à distance",
+    "headlineStart": "Je conçois des systèmes IA et des produits qui livrent",
+    "headlineHighlight": "des résultats mesurables.",
+    "subline": "Fonctionnalités LLM, agents et vision par ordinateur, avec le produit FastAPI/React qui les entoure. Je mène les projets de l'idée jusqu'à un logiciel déployé et fonctionnel, en freelance ou au sein de votre équipe à distance.",
+    "ctaPrimary": "Lancer un projet",
+    "ctaSecondary": "Télécharger le CV (EN)"
+  },
+  "availability": {
+    "status": "Ouvert aux projets & postes",
+    "location": "Alger · UTC+1",
+    "response": "Réponse < 24 h",
+    "focus": "LLM · Agents · Vision"
+  },
+  "stats": [
+    { "value": "2026", "label": "Diplôme d'ingénieur / Master en IA et Data Science de l'ENSIA" },
+    { "value": "4+", "label": "ans à concevoir, développer et livrer des logiciels" },
+    { "value": "4", "label": "pays de travail : Algérie, Émirats arabes unis, Qatar et Royaume-Uni (à distance)" },
+    { "value": "2", "label": "produits fondés et lancés de bout en bout" }
+  ],
+  "about": {
+    "name": "Salah Eddine Makdour",
+    "title": "Ingénieur IA",
+    "bio": "Je suis ingénieur IA, diplômé de l'École Nationale Supérieure d'Intelligence Artificielle (ENSIA) avec un diplôme d'ingénieur / Master en IA et Data Science. Je livre des fonctionnalités basées sur les LLM dans des SaaS en production, je mène de la recherche appliquée (dont une soumission en premier auteur à IEEE T-ITS) et je développe des systèmes de vision par ordinateur embarqués, ainsi que le produit FastAPI/React qui les entoure. Je travaille en anglais, en français et en arabe, et je prends des missions freelance en parallèle de postes à distance.",
+    "image": "/profile.png",
+    "resume": "/resume.pdf",
+    "social": {
+      "github": "https://github.com/salahmak",
+      "linkedin": "https://linkedin.com/in/salah-eddine-makdour-091081235",
+      "devpost": "https://devpost.com/salahmak"
+    }
+  },
+  "skills": [
+    {
+      "category": "LLM & Agents",
+      "items": ["Pipelines LLM", "Évaluation de LLM", "Prompt Engineering", "RAG", "Agents", "Modèles open-weight", "Quantification", "vLLM"]
+    },
+    {
+      "category": "ML & Vision par ordinateur",
+      "items": ["PyTorch", "TensorFlow", "scikit-learn", "Détection d'objets (YOLO)", "Reconnaissance et suivi de visages (ArcFace, DeepSORT)", "OCR", "Inférence embarquée (NVIDIA Jetson)", "Apprentissage par renforcement profond"]
+    },
+    {
+      "category": "Langages",
+      "items": ["Python", "TypeScript", "JavaScript", "SQL", "C++", "Dart", "Java"]
+    },
+    {
+      "category": "Ingénierie",
+      "items": ["FastAPI", "NestJS", "React", "Next.js", "PostgreSQL", "MongoDB", "Redis", "Kafka", "Docker", "CI/CD", "AWS", "Linux"]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Ingénieur Full-Stack",
+      "company": "Base360.ai - The Flex",
+      "location": "À distance (Londres, Royaume-Uni)",
+      "startDate": "septembre 2026",
+      "endDate": "décembre 2026",
+      "description": "Développement d'un SaaS de gestion locative (PMS) avec FastAPI, React, PostgreSQL (AWS RDS), Redis et Docker. Conception d'un module de gestion des avis basé sur l'IA : il agrège les avis des voyageurs sur les différents canaux de réservation (API Channex), analyse leur sentiment et fait remonter les plaintes issues des avis et des conversations aux équipes de ménage et de maintenance. Refonte du pipeline de résumés IA pour que chaque séjour ne soit résumé qu'une seule fois, puis partagé entre la gestion des avis, la boîte de réception unifiée et les résumés de séjour, supprimant les appels LLM en double. Développement d'un moteur de réservation directe avec frais Stripe et d'un système de points de fidélité avec migration en production, livrés via un workflow agentique de sessions Claude Code parallèles avec planification, revue multi-agents et tests."
+    },
+    {
+      "title": "Ingénieur logiciel (temps partiel)",
+      "company": "Dusens Research (Dusens Group)",
+      "location": "Alger, Algérie",
+      "startDate": "octobre 2025",
+      "endDate": "Aujourd'hui",
+      "description": "Membre d'un département IA nouvellement créé : architecture de logiciels internes prêts pour l'IA et de leurs pipelines de données, y compris l'intégration de pipelines IA et le déploiement de modèles. Direction du développement de SensQuest, une plateforme d'enquêtes interne (NestJS, React, PostgreSQL) remplaçant SurveyToGo, avec des contrôles qualité automatisés des entretiens (rythme, straight-lining, GPS, doublons) qui hiérarchisent les réponses à vérifier."
+    },
+    {
+      "title": "Stagiaire de recherche en IA",
+      "company": "University of Doha for Science and Technology (UDST)",
+      "location": "Doha, Qatar",
+      "startDate": "février 2026",
+      "endDate": "juillet 2026",
+      "description": "Application des LLM au triage clinique : conception d'un pipeline de bout en bout classant les passages aux urgences en trois niveaux d'acuité à partir des notes et des constantes vitales de MIMIC-IV-ED. Benchmark de quatre LLM open-weight (24-35B, quantifiés pour des GPU L4) servis via vLLM sur six stratégies de prompting, atteignant 73 % d'exactitude, avec une évaluation du sous-triage axée sur la sécurité des patients."
+    },
+    {
+      "title": "Ingénieur logiciel backend (temps partiel)",
+      "company": "Spinet NFC",
+      "location": "Algérie",
+      "startDate": "octobre 2025",
+      "endDate": "janvier 2026",
+      "description": "Développement des services backend d'une plateforme CRM : 13 microservices NestJS avec chat en temps réel et messagerie Kafka."
+    },
+    {
+      "title": "Stagiaire en IA embarquée",
+      "company": "SARL Basseer Innovation & Technology",
+      "location": "Algérie",
+      "startDate": "juillet 2024",
+      "endDate": "septembre 2024",
+      "description": "Conception d'un système d'identification et de suivi de visages en temps réel sur NVIDIA Jetson, sans dépendance au cloud : évaluation des détecteurs SSD, MTCNN, SCRFD et YOLO, appariement des identités via des embeddings ArcFace et suivi multi-personnes avec DeepSORT, avec MQTT pour la communication avec le backend."
+    },
+    {
+      "title": "Ingénieur logiciel freelance",
+      "company": "Optimus LPE",
+      "location": "À distance",
+      "startDate": "juin 2024",
+      "endDate": "septembre 2024",
+      "description": "Développement d'une PWA offline-first d'inspection d'équipements ATEX avec Next.js et Supabase, simplifiant les processus de sécurité, renforçant la prévention des pertes et facilitant la conformité réglementaire des équipements en atmosphères explosives."
+    },
+    {
+      "title": "Stagiaire de recherche en IA",
+      "company": "NYU Abu Dhabi (NYUAD)",
+      "location": "Abou Dhabi, Émirats arabes unis",
+      "startDate": "juillet 2024",
+      "endDate": "septembre 2024",
+      "description": "Contribution à l'apprentissage par renforcement profond pour l'optimisation automatique de code dans le compilateur Tiramisu, et simplification du processus de build du compilateur."
+    },
+    {
+      "title": "Stagiaire en IA embarquée",
+      "company": "SARL Basseer Innovation & Technology",
+      "location": "Algérie",
+      "startDate": "juillet 2023",
+      "endDate": "septembre 2023",
+      "description": "Conception et déploiement d'un détecteur de feu et de fumée en temps réel (YOLOv8) sur NVIDIA Jetson pour une inférence embarquée, avec des alertes MQTT à faible latence et faible bande passante."
+    },
+    {
+      "title": "Fondateur & ancien président",
+      "company": "ENSIA Tech Community",
+      "location": "Algérie",
+      "startDate": "mars 2022",
+      "endDate": "juin 2024",
+      "description": "Fondation et direction de l'un des premiers clubs scientifiques de l'ENSIA. Animation d'ateliers en IA, développement logiciel et électronique, organisation de nombreux événements techniques et pilotage de projets communautaires comme ENSIA Hub."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Diplôme d'ingénieur / Master en Intelligence Artificielle et Data Science",
+      "institution": "École Nationale Supérieure d'Intelligence Artificielle (ENSIA)",
+      "location": "Alger, Algérie",
+      "startDate": "2021",
+      "endDate": "2026",
+      "description": "Diplôme d'ingénieur / Master spécialisé en intelligence artificielle et science des données, avec de solides bases en génie logiciel. Projet de fin d'études : un framework multi-capteurs de détection des panneaux de signalisation falsifiés pour la perception ADAS, soumis en premier auteur à IEEE Transactions on Intelligent Transportation Systems."
+    },
+    {
+      "degree": "Baccalauréat Mathématiques",
+      "institution": "Lycée",
+      "location": "Algérie",
+      "startDate": "2017",
+      "endDate": "2020",
+      "description": "Obtenu avec une moyenne de 17,95 en filière Mathématiques."
+    }
+  ],
+  "projects": [
+    {
+      "title": "SensQuest - Plateforme d'enquêtes",
+      "category": "CLIENT",
+      "featured": true,
+      "role": "Ingénieur principal · Dusens Research",
+      "year": "2026",
+      "outcome": "A remplacé SurveyToGo par une plateforme interne pensée pour un contrôle qualité assisté par l'IA",
+      "metrics": ["Contrôles qualité automatisés des entretiens : rythme, straight-lining, GPS, doublons", "Réponses hiérarchisées automatiquement pour concentrer la vérification sur les cas à risque", "Backend NestJS et frontend React sur PostgreSQL"],
+      "description": "Une plateforme d'enquêtes interne conçue pour remplacer SurveyToGo chez Dusens Research. Chaque entretien passe par des contrôles qualité automatisés qui signalent un rythme trop rapide, des réponses en straight-lining, des anomalies GPS et des doublons, puis chaque réponse est classée pour que l'équipe de vérification sache où regarder en priorité.",
+      "technologies": ["NestJS", "React", "PostgreSQL", "TypeScript", "Pipelines de données"],
+      "image": "/projects/sensquest.png"
+    },
+    {
+      "title": "Syllabri - Plateforme d'apprentissage IA",
+      "category": "PRODUCT",
+      "featured": true,
+      "role": "Fondateur & ingénieur logiciel",
+      "year": "2025",
+      "outcome": "Une plateforme d'étude IA menée seul, du concept au MVP en ligne",
+      "metrics": ["Pipeline asynchrone d'ingestion de PDF avec OCR et extraction automatique des thèmes", "Chat IA, explications et génération de quiz par thème, basés sur le RAG", "Backend FastAPI et frontend React responsive"],
+      "description": "Une plateforme d'apprentissage IA full-stack où les apprenants étudient leurs propres supports de cours en PDF. Les documents importés passent par l'OCR et l'extraction de thèmes, puis deviennent un chat IA par thème, des quiz et des explications à la demande, ancrés dans le contenu source grâce au RAG.",
+      "technologies": ["Python", "FastAPI", "React", "LLM", "RAG", "OCR"],
+      "image": "/projects/syllabri.png",
+      "demo": "https://syllabri.vercel.app/"
+    },
+    {
+      "title": "Système de détection de feux de forêt",
+      "category": "CLIENT",
+      "featured": true,
+      "role": "Ingénieur IA embarquée",
+      "year": "2023",
+      "outcome": "Détection d'incendie en temps réel, en totale autonomie sur l'appareil",
+      "metrics": ["Analyse vidéo en temps réel avec YOLOv8", "Déployé sur NVIDIA Jetson pour un traitement sur site", "Alertes MQTT instantanées à faible bande passante"],
+      "description": "Un système d'IA embarquée pour la détection précoce des incendies, basé sur un modèle YOLOv8 entraîné pour l'analyse vidéo en temps réel. Déployé sur NVIDIA Jetson pour un traitement sur site, il utilise le protocole léger MQTT pour transmettre des alertes instantanées dès qu'un feu ou de la fumée est détecté.",
+      "technologies": ["Python", "YOLOv8", "OpenCV", "NVIDIA Jetson", "MQTT", "Edge Computing"],
+      "image": "/projects/forest.png"
+    },
+    {
+      "title": "Plateforme d'inspection d'équipements ATEX",
+      "category": "CLIENT",
+      "featured": true,
+      "role": "Ingénieur logiciel (freelance · Optimus LPE)",
+      "year": "2024",
+      "outcome": "Des processus d'inspection critiques simplifiés pour les atmosphères explosives",
+      "metrics": ["PWA offline-first pour les inspections sur site", "Formulaires d'inspection numériques et rapports automatisés", "Fonctionnalités de prévention des pertes et de conformité ATEX"],
+      "description": "Une PWA offline-first de gestion des inspections pour les équipements ATEX utilisés en atmosphères explosives. Développement de fonctionnalités permettant aux inspecteurs de travailler sur site sans connexion, de simplifier les processus de sécurité, de renforcer la prévention des pertes et de faciliter la conformité réglementaire.",
+      "technologies": ["Next.js", "Supabase", "PWA", "Offline-first", "Génération de PDF"],
+      "image": "/projects/atex.png"
+    },
+    {
+      "title": "Optimisation de l'affectation des chauffeurs par IA",
+      "category": "ACADEMIC",
+      "featured": true,
+      "role": "Ingénieur ML",
+      "year": "2023",
+      "outcome": "Temps d'attente des passagers réduit jusqu'à 5 fois",
+      "metrics": ["Mise en relation chauffeur-passager 5 fois plus rapide", "Plus de 86K trajets analysés", "Moins d'annulations"],
+      "description": "Un modèle d'IA qui optimise la mise en relation chauffeur-passager pour une plateforme de VTC en analysant le comportement des chauffeurs et les données de trajets. Développé en Python avec TensorFlow sur un jeu de plus de 86K enregistrements pour améliorer l'efficacité des affectations et la satisfaction des utilisateurs.",
+      "technologies": ["Python", "TensorFlow", "Modélisation prédictive", "Optimisation"],
+      "image": "/projects/yassir.png"
+    },
+    {
+      "title": "Application Notiverse",
+      "category": "PRODUCT",
+      "featured": true,
+      "role": "Fondateur & ingénieur logiciel",
+      "year": "2024",
+      "outcome": "Une app de notes offline-first en ligne, livrée seul",
+      "metrics": ["Flutter avec Clean Architecture et Riverpod", "Offline-first, avec notes texte et image", "Disponible sur notiverse.app"],
+      "description": "Une application mobile intelligente de prise et d'organisation de notes. Développée avec Flutter selon la Clean Architecture, avec Riverpod pour la gestion d'état, et conçue offline-first avec prise en charge des notes texte et image.",
+      "technologies": ["Flutter", "Dart", "Riverpod", "Clean Architecture", "Offline-first"],
+      "image": "/projects/notiverse.png",
+      "demo": "https://www.notiverse.app/"
+    },
+    {
+      "title": "Automatisation du triage clinique par LLM",
+      "category": "ACADEMIC",
+      "role": "Stagiaire IA - UDST",
+      "year": "2026",
+      "outcome": "73 % d'exactitude sur l'acuité ESI · sous-triage réduit de 5 à 12 pts",
+      "description": "Un pipeline de triage de bout en bout qui classe les passages aux urgences en trois niveaux d'acuité ESI à partir des notes cliniques et des constantes vitales de MIMIC-IV-ED, précédé d'un prétraitement en 11 étapes (parsing des constantes, gestion des valeurs aberrantes, signalement selon des seuils cliniques). Benchmark de 4 LLM open-weight (denses et MoE, 24-35B, quantifiés pour tenir dans la VRAM d'un L4) sur 6 stratégies de prompting (zero/few-shot, chain-of-thought, par rôle et sortie structurée), servis localement via vLLM avec inférence concurrente sur ~7 000 prédictions. Le meilleur résultat (Gemma-3 + few-shot) atteint 73 % d'exactitude sans aucune erreur de parsing, et une évaluation du sous-triage axée sur la sécurité a permis de le réduire de 5 à 12 points grâce à un prompting de calibration et à des exemples few-shot sélectionnés et équilibrés par classe.",
+      "technologies": ["Python", "vLLM", "PyTorch", "LLM", "Prompt Engineering"],
+      "image": "/projects/triage.png"
+    },
+    {
+      "title": "Détection de panneaux falsifiés pour l'ADAS",
+      "category": "ACADEMIC",
+      "role": "Chercheur IA - Projet de fin d'études",
+      "year": "2026",
+      "outcome": "Soumission en premier auteur à IEEE T-ITS · AUROC moyen de 0,71",
+      "description": "Un framework modulaire multi-capteurs qui signale les panneaux de signalisation falsifiés ou incohérents avec leur contexte dans la perception ADAS, en fusionnant des branches contextuelle, physique (caméra-LiDAR) et au niveau des pixels via une couche de fusion tardive pondérée par la fiabilité. Développement de la branche contextuelle (104 règles d'association + régression logistique calibrée sur BDD100K) et publication sur IEEE DataPort d'une extension publique des annotations BDD100K, vérifiée manuellement, comprenant 16 515 imagettes de panneaux étiquetées par VLM.",
+      "technologies": ["PyTorch", "Vision par ordinateur", "Fusion de capteurs", "LiDAR", "Règles d'association"],
+      "image": "/projects/adas.png",
+      "dataset": "https://ieee-dataport.org/documents/bdd100k-mutcd-fine-grained-human-verified-traffic-sign-type-annotations-bdd100k-dataset"
+    },
+    {
+      "title": "Système de détection et d'identification faciale",
+      "category": "CLIENT",
+      "role": "Ingénieur IA embarquée",
+      "year": "2024",
+      "description": "Identification faciale en temps réel sur NVIDIA Jetson pour le contrôle d'accès et la sécurité. Évaluation des détecteurs SSD, MTCNN, SCRFD et YOLO, utilisation d'ArcFace pour des embeddings précis et de DeepSORT pour un suivi robuste, avec MQTT pour une communication efficace avec le backend.",
+      "technologies": ["Vision par ordinateur", "ArcFace", "DeepSORT", "NVIDIA Jetson", "IA embarquée"],
+      "image": "/projects/face-recognition.png"
+    },
+    {
+      "title": "CourseSeeker",
+      "category": "ACADEMIC",
+      "role": "Développeur backend",
+      "year": "2023",
+      "description": "Backend d'un annuaire en ligne d'écoles privées : TypeScript, Express.js et PostgreSQL, avec des API REST entièrement documentées.",
+      "technologies": ["TypeScript", "Express.js", "PostgreSQL"],
+      "image": "/projects/course-seeker.png",
+      "github": "https://github.com/Online-directory-for-Private-Schools/backend",
+      "demo": "https://course-seeker-api-docs.vercel.app/"
+    }
+  ],
+  "testimonials": [],
+  "contact": {
+    "email": "salah.mak@protonmail.com",
+    "phone": "(+213) 562193983",
+    "address": "Alger, Algérie"
+  }
+}
